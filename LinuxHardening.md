@@ -2,11 +2,12 @@
 
 ## 全般
 
-セキュリティ はじめの一歩.html
+* セキュリティ はじめの一歩
 http://archive.linux.or.jp/security/firststep.html
 
-
+* Red Hat Enterprise Linux 7 のセキュリティーに関するガイド
+https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/security_guide/
 
 ## パスワードファイル
-Linux の UNIX パスワード認証について調べた - CUBE SUGAR CONTAINER.html
+* Linux の UNIX パスワード認証について調べた - CUBE SUGAR CONTAINER
 https://blog.amedama.jp/entry/linux-shadow-passwd
