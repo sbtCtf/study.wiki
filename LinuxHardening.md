@@ -5,6 +5,7 @@
 * [セキュリティ はじめの一歩](http://archive.linux.or.jp/security/firststep.html)
 
 * [Red Hat Enterprise Linux 7 のセキュリティーに関するガイド](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/security_guide/)
+* [procファイルシステム配下のトップレベルファイル](http://web.mit.edu/rhel-doc/4/RH-DOCS/rhel-rg-ja-4/s1-proc-topfiles.html)
 
 ## 不要なパスワードの削除
 * [Linux の UNIX パスワード認証について調べた - CUBE SUGAR CONTAINER](https://blog.amedama.jp/entry/linux-shadow-passwd)
