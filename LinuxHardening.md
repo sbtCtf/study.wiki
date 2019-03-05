@@ -12,6 +12,10 @@ https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/se
 * Linux の UNIX パスワード認証について調べた - CUBE SUGAR CONTAINER  
 https://blog.amedama.jp/entry/linux-shadow-passwd
 
-## Change log
-* BUSYBOX  
+## Change logの確認
+* BUSY BOX  
 https://busybox.net
+
+* OpenSSL  
+[/news/changelog.html](https://www.openssl.org/news/changelog.html)
+
