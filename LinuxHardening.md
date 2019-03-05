@@ -10,9 +10,6 @@
 * [Linux の UNIX パスワード認証について調べた - CUBE SUGAR CONTAINER](https://blog.amedama.jp/entry/linux-shadow-passwd)
 
 ## Change logの確認
-* BUSY BOX  
-https://busybox.net
-
-* OpenSSL  
-[/news/changelog.html](https://www.openssl.org/news/changelog.html)
+* [Busy Box](https://busybox.net)
+* [OpenSSL](https://www.openssl.org/news/changelog.html)
 
