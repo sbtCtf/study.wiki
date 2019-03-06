@@ -24,9 +24,11 @@
 #### SQLインジェクション
 
 
+### 脆弱性情報の収集
+#### CVE
+* [JVN iPedia - 脆弱性対策情報データベース](https://jvndb.jvn.jp/)
 
-
-### Change logの確認
+#### Change logの確認
 * [Busy Box](https://busybox.net)
 * [OpenSSL](https://www.openssl.org/news/changelog.html)
 
