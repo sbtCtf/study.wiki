@@ -40,3 +40,4 @@
 * [OpenSSH: Release Notes](https://www.openssh.com/releasenotes.html)
 * [OpenSSH: これまでのリリースの変更点](https://www.unixuser.org/~haruyama/security/openssh/henkouten/)
 * [OpenSSH: Bug List](https://bugzilla.mindrot.org/buglist.cgi?bug_status=__open__&no_redirect=1&order=Importance&product=Portable%20OpenSSH&query_format=specific)
+* https://www.lighttpd.net/download/
