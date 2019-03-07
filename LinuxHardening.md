@@ -31,8 +31,9 @@
 #### CVE
 * [JVN iPedia - 脆弱性対策情報データベース](https://jvndb.jvn.jp/)
 
-#### Change logの確認
+### Change logの確認
 * [Busy Box](https://busybox.net)
 * [OpenSSL](https://www.openssl.org/news/changelog.html)
-
-
+* [OpenSSH: Release Notes](https://www.openssh.com/releasenotes.html)
+* [OpenSSH: これまでのリリースの変更点](https://www.unixuser.org/~haruyama/security/openssh/henkouten/)
+* [OpenSSH: Bug List](https://bugzilla.mindrot.org/buglist.cgi?bug_status=__open__&no_redirect=1&order=Importance&product=Portable%20OpenSSH&query_format=specific)
