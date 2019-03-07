@@ -10,6 +10,8 @@
 * [セキュリティ はじめの一歩 - 日本Linux協会](http://archive.linux.or.jp/security/firststep.html)
 
 * [Red Hat Enterprise Linux 7 のセキュリティーに関するガイド - REDHAT](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/security_guide/)
+* [CheatSheetSeries - OWASP](https://github.com/OWASP/CheatSheetSeries/blob/master/Index.md)
+* [IoT Security Guidance - OWASP](https://www.owasp.org/index.php/IoT_Security_Guidance#Manufacturer_IoT_Security_Guidance)
 
 * [1.最低限必要なセキュリティ対策 - MIRACLE LINUX](https://users.miraclelinux.com/technet/document/linux/training/2_4_1.html)
 ----------------------------
@@ -21,8 +23,6 @@
 ### WEBアプリケーション設計
 * [安全なウェブサイトの運用管理に向けての20ヶ条 ～セキュリティ対策のチェックポイント～ - IPA 独立行政法人 情報処理推進機構](https://www.ipa.go.jp/security/vuln/websitecheck.html)
 
-### OWASP
-[OWASP/CheatSheetSeries: The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.](https://github.com/OWASP/CheatSheetSeries/blob/master/Index.md)
 
 #### SQLインジェクション
 
