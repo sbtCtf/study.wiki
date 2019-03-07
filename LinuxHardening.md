@@ -20,7 +20,7 @@
 ### 不要なパスワードの削除
 * [Linux の UNIX パスワード認証について調べた - CUBE SUGAR CONTAINER](https://blog.amedama.jp/entry/linux-shadow-passwd)
 
-### sshの設定
+### OpenSSHの設定
 * [SSH サーバセキュリティ設定ガイド V1.0 - 日本シーサート協議会](https://www.nca.gr.jp/activity/sshconfig-wg.html)
 
 ### WEBアプリケーション設計
