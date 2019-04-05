@@ -4,8 +4,12 @@
 
 <details><summary>準備</summary><div>
 
-```rb
-puts 'Hello, World'
+```Shell
+set disassembly-flavor intel
+layout asm
+layout regs
+break main
+disassemble main
 ```
 </div></details>
 
