@@ -22,3 +22,15 @@ with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Developmen
 
 # 64bit環境で32bitアプリのテスト
 [Ubuntu 14.04 64bit で 32bit アプリを動作させる方法](http://agekuno.hatenablog.com/entry/2014/10/22/190712)
+
+<details><summary>準備 実行環境とコンパイル環境</summary><div>
+
+```Shell
+sudo dpkg --add-architecture i386
+sudo apt-get update
+sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386
+sudo apt-get install gcc-multilib g++-multilib
+```
+</div></details>
+
+
