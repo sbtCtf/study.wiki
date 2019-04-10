@@ -2,7 +2,7 @@
 [The purpose of this paper is to learn the basics of 64 bits buffer overflow.](https://dl.packetstormsecurity.net/papers/attack/64bit-overflow.pdf)
 
 
-<details><summary>準備</summary><div>
+<details><summary>【準備】 GDB初期設定</summary><div>
 
 ```Shell
 set disassembly-flavor intel
@@ -20,10 +20,13 @@ disassemble main
 with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Development_with_GDB_and_PEDA_Slides.pdf)
 
 
+# 中級
+[namdicul's blog 2018 SECCON CTFで出題された「classic pwn」のwriteup](http://tomonori4565.hatenablog.com/entry/2018/11/12/152738)
+
 # 64bit環境で32bitアプリのテスト
 [Ubuntu 14.04 64bit で 32bit アプリを動作させる方法](http://agekuno.hatenablog.com/entry/2014/10/22/190712)
 
-<details><summary>準備 実行環境とコンパイル環境</summary><div>
+<details><summary>【準備】 実行環境とコンパイル環境</summary><div>
 
 ```Shell
 sudo dpkg --add-architecture i386
