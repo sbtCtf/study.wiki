@@ -18,3 +18,7 @@ disassemble main
 
 [Linux Interactive Exploit Development
 with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Development_with_GDB_and_PEDA_Slides.pdf)
+
+
+# 64bit環境で32bitアプリのテスト
+[Ubuntu 14.04 64bit で 32bit アプリを動作させる方法](http://agekuno.hatenablog.com/entry/2014/10/22/190712)
