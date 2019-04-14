@@ -18,7 +18,7 @@ EOF
 
 <details><summary>【準備】 ｃソースファイル作成</summary><div>
 
-```Shell
+```C
 tee ~/bof.c <<EOF >/dev/null
 #include <stdio.h>
 #include <string.h>
