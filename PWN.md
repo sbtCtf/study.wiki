@@ -12,19 +12,29 @@ layout regs
 break main
 disassemble main
 EOF
+
 ```
 </div></details>
 
 <details><summary>【準備】 ｃソースファイル作成</summary><div>
 
 ```Shell
-tee ~/.gdbinit <<EOF >/dev/null
-set disassembly-flavor intel
-layout asm
-layout regs
-break main
-disassemble main
+tee ~/bof.c <<EOF >/dev/null
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+int main(int argc, char **argv) {
+	char buffer[256];
+	if(argc != 2) {
+		exit(0);
+	}
+	printf("%p\n", buffer);
+	strcpy(buffer, argv[1]);
+	printf("%s\n", buffer);
+	return 0;
+}
 EOF
+
 ```
 </div></details>
 
