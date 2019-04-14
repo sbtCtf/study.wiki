@@ -2,14 +2,29 @@
 [The purpose of this paper is to learn the basics of 64 bits buffer overflow.](https://dl.packetstormsecurity.net/papers/attack/64bit-overflow.pdf)
 
 
-<details><summary>【準備】 GDB初期設定</summary><div>
+<details><summary>【準備】 GDB初期設定ファイル作成</summary><div>
 
 ```Shell
+tee ~/.gdbinit <<EOF >/dev/null
 set disassembly-flavor intel
 layout asm
 layout regs
 break main
 disassemble main
+EOF
+```
+</div></details>
+
+<details><summary>【準備】 ｃソースファイル作成</summary><div>
+
+```Shell
+tee ~/.gdbinit <<EOF >/dev/null
+set disassembly-flavor intel
+layout asm
+layout regs
+break main
+disassemble main
+EOF
 ```
 </div></details>
 
