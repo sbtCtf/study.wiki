@@ -63,3 +63,11 @@ sudo apt-get install gcc-multilib g++-multilib
 
 [最強の dotfiles 駆動開発と GitHub で管理する運用方法](https://qiita.com/b4b4r07/items/b70178e021bef12cd4a2)
 [x86/x86-64/ARM/AArch64/PowerPC/PowerPC64のアセンブリコードを読んでみる - ももいろテクノロジー](http://inaz2.hatenablog.com/entry/2015/11/21/182410)
+
+<details><summary>【準備】 各アーキテクチャ用のgccとobjdumpをインストール</summary><div>
+```Shell
+sudo apt-get update
+sudo apt-get -y install gcc libc6-dev-i386 gcc-arm-linux-gnueabi gcc-aarch64-linux-gnu gcc-powerpc-linux-gnu gcc-powerpc64le-linux-gnu binutils-multiarch
+```
+</div></details>
+
