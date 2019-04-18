@@ -6,6 +6,7 @@
 
 ```Shell
 tee ~/.gdbinit <<EOF >/dev/null
+file ./bof
 set disassembly-flavor intel
 layout asm
 layout regs
