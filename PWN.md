@@ -75,4 +75,4 @@ sudo apt-get -y install gcc libc6-dev-i386 gcc-arm-linux-gnueabi gcc-aarch64-lin
 
 # GDB使い方
 [GDB マニュアル](http://www.asahi-net.or.jp/~wg5k-ickw/html/online/gdb-4.18/gdb_toc.html)
-
+[gdbの使い方のメモ - ももいろテクノロジー](http://inaz2.hatenablog.com/entry/2014/05/03/044943)
