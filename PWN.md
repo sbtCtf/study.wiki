@@ -63,6 +63,7 @@ sudo apt-get install gcc-multilib g++-multilib
 </div></details>
 
 [最強の dotfiles 駆動開発と GitHub で管理する運用方法](https://qiita.com/b4b4r07/items/b70178e021bef12cd4a2)
+
 [x86/x86-64/ARM/AArch64/PowerPC/PowerPC64のアセンブリコードを読んでみる - ももいろテクノロジー](http://inaz2.hatenablog.com/entry/2015/11/21/182410)
 
 <details><summary>【準備】 各アーキテクチャ用のgccとobjdumpをインストール</summary><div>
@@ -75,4 +76,5 @@ sudo apt-get -y install gcc libc6-dev-i386 gcc-arm-linux-gnueabi gcc-aarch64-lin
 
 # GDB使い方
 [GDB マニュアル](http://www.asahi-net.or.jp/~wg5k-ickw/html/online/gdb-4.18/gdb_toc.html)
+
 [gdbの使い方のメモ - ももいろテクノロジー](http://inaz2.hatenablog.com/entry/2014/05/03/044943)
