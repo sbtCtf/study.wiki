@@ -67,6 +67,8 @@ x/20xg $rsp
 ### スタックのイメージ
 [CTFで学ぶ脆弱性（スタックバッファオーバーフロー編・その1） | NTTデータ先端技術株式会社](http://www.intellilink.co.jp/article/column/ctf01.html)
 
+[ASLRがあっても出来るreturn-to-libc攻撃 | 月と燃素と、ひと匙の砂糖](https://7io.org/2010/07/04/17:30:00/)
+
 ### GDB使い方
 [GDB マニュアル](http://www.asahi-net.or.jp/~wg5k-ickw/html/online/gdb-4.18/gdb_toc.html)
 
