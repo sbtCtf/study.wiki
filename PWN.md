@@ -1,15 +1,4 @@
 
-# GDB使い方
-[GDB マニュアル](http://www.asahi-net.or.jp/~wg5k-ickw/html/online/gdb-4.18/gdb_toc.html)
-
-[gdbの使い方のメモ - ももいろテクノロジー](http://inaz2.hatenablog.com/entry/2014/05/03/044943)
-
-[Linux Interactive Exploit Development
-with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Development_with_GDB_and_PEDA_Slides.pdf)
-
-# x64アセンブリ
-[x64 アセンブリ 入門 - ゾンビ狩りクラブ](http://www.zombie-hunting-club.com/entry/2017/10/22/010630#leave)
-
 # 初級
 [The purpose of this paper is to learn the basics of 64 bits buffer overflow.](https://dl.packetstormsecurity.net/papers/attack/64bit-overflow.pdf)
 
@@ -72,3 +61,22 @@ x/20xg $rsp
 
 [ももいろテクノロジー x64でスタックバッファオーバーフローをやってみる](http://inaz2.hatenablog.com/entry/2014/07/04/001851)
 
+# その他
+## 参考資料
+
+### スタックのイメージ
+[CTFで学ぶ脆弱性（スタックバッファオーバーフロー編・その1） | NTTデータ先端技術株式会社](http://www.intellilink.co.jp/article/column/ctf01.html)
+
+### GDB使い方
+[GDB マニュアル](http://www.asahi-net.or.jp/~wg5k-ickw/html/online/gdb-4.18/gdb_toc.html)
+
+[gdbの使い方のメモ - ももいろテクノロジー](http://inaz2.hatenablog.com/entry/2014/05/03/044943)
+
+[Linux Interactive Exploit Development
+with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Development_with_GDB_and_PEDA_Slides.pdf)
+
+### x64アセンブリ
+[x64 アセンブリ 入門 - ゾンビ狩りクラブ](http://www.zombie-hunting-club.com/entry/2017/10/22/010630#leave)
+
+### 様々な攻撃手法
+[Return-Oriented Programmingで64ビットLinuxを攻撃する手法 | POSTD](https://postd.cc/64-bit-linux-return-oriented-programming/)
