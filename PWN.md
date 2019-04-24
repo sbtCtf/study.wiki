@@ -4,6 +4,9 @@
 
 [gdbの使い方のメモ - ももいろテクノロジー](http://inaz2.hatenablog.com/entry/2014/05/03/044943)
 
+[Linux Interactive Exploit Development
+with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Development_with_GDB_and_PEDA_Slides.pdf)
+
 # x64アセンブリ
 [x64 アセンブリ 入門 - ゾンビ狩りクラブ](http://www.zombie-hunting-club.com/entry/2017/10/22/010630#leave)
 
@@ -63,12 +66,9 @@ x/20xg $rsp
 </div></details>
 
 
-[ももいろテクノロジー x64でスタックバッファオーバーフローをやってみる](http://inaz2.hatenablog.com/entry/2014/07/04/001851)
-
-[Linux Interactive Exploit Development
-with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Development_with_GDB_and_PEDA_Slides.pdf)
-
-
 # 中級
 [namdicul's blog 2018 SECCON CTFで出題された「classic pwn」のwriteup](http://tomonori4565.hatenablog.com/entry/2018/11/12/152738)
+
+
+[ももいろテクノロジー x64でスタックバッファオーバーフローをやってみる](http://inaz2.hatenablog.com/entry/2014/07/04/001851)
 
