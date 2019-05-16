@@ -79,6 +79,12 @@ x/20xg $rsp
 [Linux Interactive Exploit Development
 with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Development_with_GDB_and_PEDA_Slides.pdf)
 
+[簡単なプログラムをgdb-pedaで解析する - Szarny.io](http://szarny.hatenablog.com/entry/2017/08/27/174011)
+
+[gdb-peda 使い方 コマンド一覧 - miyagawNote](http://ta1se1.hatenablog.com/entry/gdb/peda/command)
+
+[バッファオーバーフローを実験する(deadbeefとeip奪取) - Szarny.io](http://szarny.hatenablog.com/entry/2017/08/29/050246)
+
 ### x64アセンブリ
 [x64 アセンブリ 入門 - ゾンビ狩りクラブ](http://www.zombie-hunting-club.com/entry/2017/10/22/010630#leave)
 
