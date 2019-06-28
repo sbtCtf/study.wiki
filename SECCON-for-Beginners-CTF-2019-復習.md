@@ -7,3 +7,4 @@
 # PWN補足
 
 [mccctfpwn-170710074836.pdf](https://github.com/sbtCtf/study/files/3340162/mccctfpwn-170710074836.pdf)
+(URL:[MCC CTF講習会 pwn編](https://www.slideshare.net/hama7230/mcc-ctf-pwn?from_action=save))
