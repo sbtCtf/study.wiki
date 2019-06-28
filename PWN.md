@@ -85,6 +85,8 @@ with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Developmen
 
 [バッファオーバーフローを実験する(deadbeefとeip奪取) - Szarny.io](http://szarny.hatenablog.com/entry/2017/08/29/050246)
 
+[Radare2 はじめの一歩 - trident-shield’s blog](https://trident-shield.hatenablog.com/entry/2018/10/21/010130)
+
 ### x64アセンブリ
 [x64 アセンブリ 入門 - ゾンビ狩りクラブ](http://www.zombie-hunting-club.com/entry/2017/10/22/010630#leave)
 
