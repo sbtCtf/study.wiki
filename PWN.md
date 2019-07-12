@@ -2,18 +2,14 @@
 # 初級
 [The purpose of this paper is to learn the basics of 64 bits buffer overflow.](https://dl.packetstormsecurity.net/papers/attack/64bit-overflow.pdf)
 
-<details><summary>【準備】 GDB初期設定ファイル作成</summary><div>
+<details><summary>【準備】 gdb-pedaインストール</summary><div>
+
+[longld/peda: PEDA - Python Exploit Development Assistance for GDB](https://github.com/longld/peda)
 
 ```Shell
-tee ~/.gdbinit <<EOF >/dev/null
-file ./bof
-set disassembly-flavor intel
-layout asm
-layout regs
-break *main+109
-disassemble main
-EOF
-
+git clone https://github.com/longld/peda.git ~/peda
+echo "source ~/peda/peda.py" >> ~/.gdbinit
+echo "DONE! debug your program with gdb and enjoy"
 ```
 </div></details>
 
