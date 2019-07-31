@@ -4,15 +4,17 @@
 
 <details><summary>【準備】 gdb-pedaインストール</summary><div>
 
-色がついて見やすくなります。
-
-[longld/peda: PEDA - Python Exploit Development Assistance for GDB](https://github.com/longld/peda)
+gdbの拡張モジュール。色がついて見やすくなります。
 
 ```Shell
 git clone https://github.com/longld/peda.git ~/peda
 echo "source ~/peda/peda.py" >> ~/.gdbinit
 echo "DONE! debug your program with gdb and enjoy"
 ```
+
+[longld/peda: PEDA - Python Exploit Development Assistance for GDB](https://github.com/longld/peda)
+
+
 </div></details>
 
 <details><summary>【準備】 演習に使用するファイルを取得</summary><div>
