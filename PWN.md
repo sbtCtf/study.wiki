@@ -13,25 +13,10 @@ echo "DONE! debug your program with gdb and enjoy"
 ```
 </div></details>
 
-<details><summary>【準備】 ｃソースファイル作成</summary><div>
+<details><summary>【準備】 演習に使用するファイルを取得</summary><div>
 
-```C
-tee ~/bof.c <<EOF >/dev/null
-#include <stdio.h>
-#include <string.h>
-#include <stdlib.h>
-int main(int argc, char **argv) {
-    char buffer[256];
-    if(argc != 2) {
-        exit(0);
-    }
-    printf("%p\n", buffer);
-    strcpy(buffer, argv[1]);
-    printf("%s\n", buffer);
-    return 0;
-}
-EOF
-
+```Shell
+git clone https://github.com/sbtCtf/study.git
 ```
 </div></details>
 
