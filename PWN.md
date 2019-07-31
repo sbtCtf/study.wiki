@@ -24,6 +24,19 @@ git clone https://github.com/sbtCtf/study.git
 ```
 </div></details>
 
+</div></details>
+
+<details><summary>【準備】 gdb-pedaコマンド</summary><div>
+
+|  入力 | 機能                             |
+|:-----:|----------------------------------|
+| start | デバッグ開始。main関数でブレーク |
+|       |                                  |
+|       |                                  |
+
+</div></details>
+
+
 <details><summary>【手順】 コピペ用</summary><div>
 
 ```
