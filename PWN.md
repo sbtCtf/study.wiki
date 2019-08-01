@@ -26,14 +26,20 @@ git clone https://github.com/sbtCtf/study.git
 
 </div></details>
 
-<details><summary>【準備】 gdb-pedaコマンド</summary><div>
+<details><summary>【準備】 gdb-pedaコマンド</summary><div>  
 
-|  入力 | 機能                             |
-|:-----:|----------------------------------|
-| start | デバッグ開始。main関数でブレーク |
-|       |                                  |
-|       |                                  |
+[gdb-peda 使い方 コマンド一覧 - miyagawNote](http://ta1se1.hatenablog.com/entry/gdb/peda/command)  
 
+|      入力     |                        機能                       |
+|:-------------:|:-------------------------------------------------:|
+| start [引数]  | デバッグ開始。main関数でブレーク                  |
+| ni            | ステップオーバー実行 (call先の関数内には入らない) |
+| b [*アドレス] | アドレスを指定してブレークポイントを設定する      |
+|               |                                                   |
+|               |                                                   |
+|               |                                                   |
+|               |                                                   |
+|               |                                                   |
 </div></details>
 
 
