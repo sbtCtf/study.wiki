@@ -2,17 +2,22 @@
 # 初級
 [The purpose of this paper is to learn the basics of 64 bits buffer overflow.](https://dl.packetstormsecurity.net/papers/attack/64bit-overflow.pdf)
 
-<details><summary>【準備】 gdb-pedaインストール</summary><div>
+<details><summary>【準備】 gdb-pedaのインストール</summary><div>
 
-gdbの拡張モジュール。色がついて見やすくなります。
+gdb-pedaとは、gdbの拡張モジュール。色がついて見やすくなります。
+[longld/peda: PEDA - Python Exploit Development Assistance for GDB](https://github.com/longld/peda)
+
+---
+インストール方法
 
 ```Shell
 git clone https://github.com/longld/peda.git ~/peda
 echo "source ~/peda/peda.py" >> ~/.gdbinit
-echo "DONE! debug your program with gdb and enjoy"
 ```
+---
+インストール完了確認方法  
+gdbを起動して、プロンプトがgdb-peda$になっている事。
 
-[longld/peda: PEDA - Python Exploit Development Assistance for GDB](https://github.com/longld/peda)
 
 
 </div></details>
