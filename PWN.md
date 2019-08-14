@@ -4,7 +4,9 @@
 
 <details><summary>【準備】 gdb-pedaのインストール</summary><div>
 
-gdb-pedaとは、gdbの拡張モジュール。色がついて見やすくなります。
+gdbの拡張モジュール。  
+色がついたり、便利なコマンドが追加されます。  
+
 [longld/peda: PEDA - Python Exploit Development Assistance for GDB](https://github.com/longld/peda)
 
 ---
@@ -15,8 +17,10 @@ git clone https://github.com/longld/peda.git ~/peda
 echo "source ~/peda/peda.py" >> ~/.gdbinit
 ```
 ---
-インストール完了確認方法  
-gdbを起動して、プロンプトがgdb-peda$になっている事。
+確認方法
+
+1. gdbを起動
+1. プロンプトがgdb-peda$で有る事を確認。
 
 
 
