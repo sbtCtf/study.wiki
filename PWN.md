@@ -22,9 +22,27 @@ echo "source ~/peda/peda.py" >> ~/.gdbinit
 1. gdbを起動
 1. プロンプトがgdb-peda$で有る事を確認。
 
+</div></details>
 
+<details><summary>【準備】 gdb-pedaのコマンド</summary><div>  
+
+[gdb-peda 使い方 コマンド一覧 - miyagawNote](http://ta1se1.hatenablog.com/entry/gdb/peda/command)  
+
+|      入力     |                        機能                       |
+|:-------------:|:-------------------------------------------------:|
+| start [引数]<br>(例:start hogehoge)  | デバッグ開始。main関数でブレーク。<br>(例:hogehogeを引数に与えてデバッグ開始)                  |
+| ni            | ステップオーバー実行 (call先の関数内には入らない) |
+| b [*アドレス]<br>(例:b *main+6) | 指定したアドレスにブレークポイントを設定。<br>(例:mainから6byte後にブレークポイントを設定)          |
+|               |                                                   |
+|               |                                                   |
+|               |                                                   |
+|               |                                                   |
+| quit          | 終了                                              |
 
 </div></details>
+
+
+
 
 <details><summary>【準備】 演習に使用するファイルを取得</summary><div>
 
@@ -34,24 +52,6 @@ git clone https://github.com/sbtCtf/study.git
 </div></details>
 
 </div></details>
-
-<details><summary>【準備】 gdb-pedaコマンド</summary><div>  
-
-[gdb-peda 使い方 コマンド一覧 - miyagawNote](http://ta1se1.hatenablog.com/entry/gdb/peda/command)  
-
-|      入力     |                        機能                       | 例        |
-|:-------------:|:-------------------------------------------------:|-----------|
-| start [引数]  | デバッグ開始。main関数でブレーク                  | start AAA |
-| ni            | ステップオーバー実行 (call先の関数内には入らない) |           |
-| b [*アドレス] | 指定したアドレスにブレークポイントを設定          | b *main+6 |
-|               |                                                   |           |
-|               |                                                   |           |
-|               |                                                   |           |
-|               |                                                   |           |
-| quit          | 終了                                              |           |
-
-</div></details>
-
 
 <details><summary>【手順】 コピペ用</summary><div>
 
