@@ -115,6 +115,11 @@ with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Developmen
 
 [pwnに関する初歩的ないくつかの手順を確認する - moragramming!](https://moraprogramming.hateblo.jp/entry/2017/12/25/231943)
 
+### scapy
+
+[Scapyで作る・解析するパケット](https://www.slideshare.net/takahoyo/scapy-53353876)
+[secdev/scapy: Scapy: the Python-based interactive packet manipulation program & library. Supports Python 2 & Python 3.](https://github.com/secdev/scapy)
+
 ### 問題集
 
 [ROP Emporium Writeup(32bit) - yyy](http://ywkw1717.hatenablog.com/entry/2017/12/07/235405)
