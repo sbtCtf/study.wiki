@@ -119,6 +119,7 @@ with GDB and PEDA](http://ropshell.com/peda/Linux_Interactive_Exploit_Developmen
 
 [Scapyで作る・解析するパケット](https://www.slideshare.net/takahoyo/scapy-53353876)
 [secdev/scapy: Scapy: the Python-based interactive packet manipulation program & library. Supports Python 2 & Python 3.](https://github.com/secdev/scapy)
+[scapy – Pythonベースのインタラクティブなパケット操作 – GitHubじゃ！Pythonじゃ！](https://githubja.com/secdev/scapy)
 
 ### 問題集
 
